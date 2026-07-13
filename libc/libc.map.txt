@@ -1627,6 +1627,7 @@ LIBC_37 { # introduced=37
 
 LIBC_PRIVATE {
   global:
+    __system_property_set_app_compat;
     __accept4; # arm x86
     __adddf3; # arm
     __addsf3; # arm
